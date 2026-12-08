@@ -99,13 +99,13 @@ export const events: EventItem[] = [
   {
     id: "presepi-viventi-costiera",
     title: "Lebende Krippen der Küste",
-    subtitle: "Vier Bergdörfer verwandeln sich in eine Krippe.",
+    subtitle: "Drei Dörfer verwandeln sich in eine Krippe.",
     category: "TRADITION",
     area: "costiera-amalfitana",
     image: "/images/agerola-hero.webp",
-    date: "26. Dez 2026 – 6. Jan 2027",
-    location: "Agerola, Albori, Pontone, Furore",
-    description: "Agerola, Albori di Vietri, Pontone di Scala und Furore stellen zwischen Weihnachten und Dreikönig die Krippe nach.",
+    date: "19. Dez 2026 – 9. Jan 2027",
+    location: "Agerola, Cetara, Ravello",
+    description: "Campora in Agerola mit Verkostungsroute, die zehnte Ausgabe in Cetara und ein Abend in Ravello; Atrani wartet noch auf Termine.",
     path: "/de-de/veranstaltungen/amalfikueste/presepi-viventi-costiera/",
   },
   {

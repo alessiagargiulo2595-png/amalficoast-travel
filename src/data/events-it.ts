@@ -99,13 +99,13 @@ export const events: EventItem[] = [
   {
     id: "presepi-viventi-costiera",
     title: "Presepi viventi della Costiera",
-    subtitle: "Quattro borghi si trasformano in presepe.",
+    subtitle: "Tre borghi si trasformano in presepe.",
     category: "TRADIZIONI",
     area: "costiera-amalfitana",
     image: "/images/agerola-hero.webp",
-    date: "26 dic 2026 – 6 gen 2027",
-    location: "Agerola, Albori, Pontone, Furore",
-    description: "Agerola, Albori di Vietri, Pontone di Scala e Furore mettono in scena il presepe fra Natale e la Befana.",
+    date: "19 dic 2026 – 9 gen 2027",
+    location: "Agerola, Cetara, Ravello",
+    description: "Campora di Agerola con il percorso di assaggi, la decima edizione a Cetara e una sera a Ravello; Atrani in attesa delle date.",
     path: "/it-it/eventi/costiera-amalfitana/presepi-viventi-costiera/",
   },
   {

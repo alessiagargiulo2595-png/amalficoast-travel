@@ -99,13 +99,13 @@ export const events: EventItem[] = [
   {
     id: "presepi-viventi-costiera",
     title: "Belenes vivientes de la costa",
-    subtitle: "Cuatro pueblos de montaña se convierten en belén.",
+    subtitle: "Tres pueblos se convierten en belén.",
     category: "TRADICION",
     area: "costiera-amalfitana",
     image: "/images/agerola-hero.webp",
-    date: "26 dic 2026 – 6 ene 2027",
-    location: "Agerola, Albori, Pontone, Furore",
-    description: "Agerola, Albori di Vietri, Pontone di Scala y Furore escenifican el belén entre Navidad y Reyes.",
+    date: "19 dic 2026 – 9 ene 2027",
+    location: "Agerola, Cetara, Ravello",
+    description: "Campora de Agerola con su ruta de degustaciones, la décima edición en Cetara y una tarde en Ravello; Atrani, a la espera de fechas.",
     path: "/es-es/eventos/costa-amalfitana/presepi-viventi-costiera/",
   },
   {

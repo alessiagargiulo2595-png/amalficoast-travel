@@ -99,13 +99,13 @@ export const events: EventItem[] = [
   {
     id: "presepi-viventi-costiera",
     title: "Living nativity scenes",
-    subtitle: "Four hill villages turn themselves into a nativity.",
+    subtitle: "Three villages turn themselves into a nativity.",
     category: "TRADITION",
     area: "costiera-amalfitana",
     image: "/images/agerola-hero.webp",
-    date: "26 Dec 2026 – 6 Jan 2027",
-    location: "Agerola, Albori, Pontone, Furore",
-    description: "Agerola, Albori di Vietri, Pontone di Scala and Furore stage the nativity between Christmas and Epiphany.",
+    date: "19 Dec 2026 – 9 Jan 2027",
+    location: "Agerola, Cetara, Ravello",
+    description: "Campora in Agerola with its food tasting trail, the tenth edition in Cetara and one evening in Ravello; Atrani awaiting dates.",
     path: "/en-us/events/amalfi-coast/presepi-viventi-costiera/",
   },
   {

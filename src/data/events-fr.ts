@@ -99,13 +99,13 @@ export const events: EventItem[] = [
   {
     id: "presepi-viventi-costiera",
     title: "Crèches vivantes de la côte",
-    subtitle: "Quatre villages de montagne se transforment en crèche.",
+    subtitle: "Trois villages se transforment en crèche.",
     category: "TRADITION",
     area: "costiera-amalfitana",
     image: "/images/agerola-hero.webp",
-    date: "26 déc 2026 – 6 jan 2027",
-    location: "Agerola, Albori, Pontone, Furore",
-    description: "Agerola, Albori di Vietri, Pontone di Scala et Furore mettent en scène la crèche entre Noël et l'Épiphanie.",
+    date: "19 déc 2026 – 9 jan 2027",
+    location: "Agerola, Cetara, Ravello",
+    description: "Campora d'Agerola et son parcours de dégustations, la dixième édition à Cetara et une soirée à Ravello ; Atrani attend ses dates.",
     path: "/fr-fr/evenements/cote-amalfitaine/presepi-viventi-costiera/",
   },
   {
