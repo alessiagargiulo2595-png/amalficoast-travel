@@ -12,6 +12,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '48',
+    title: "Luci d'Artista a Salerno: Luminarie di Natale 2026/2027",
+    slug: 'luminarie-natalizie-salerno-luci-artista',
+    excerpt: "La ventunesima edizione dal 7 novembre 2026 al 24 gennaio 2027: 31 installazioni e 4 videomapping gratuiti, il percorso, la metropolitana serale e come arrivare da Sorrento e dalla Costiera.",
+    category: 'GUIDE',
+    date: '8 Dicembre 2026',
+    readTime: '8 min',
+    image: '/images/luci-artista-salerno-hero.webp',
+    path: '/it-it/blog/luminarie-natalizie-salerno-luci-artista/',
+  },
+  {
     id: '47',
     title: "Tombola napoletana e smorfia: cosa significano i numeri",
     slug: 'tombola-napoletana-smorfia',
@@ -123,14 +134,14 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: '37',
-    title: 'Luminarie di Natale a Sorrento e Salerno',
-    slug: 'luminarie-natalizie-sorrento-salerno',
-    excerpt: "Luci d'Artista e M'illumino d'Inverno: date attese per la stagione 2026/2027, dove sono le installazioni, trasporti serali e come combinare le due città in un solo viaggio.",
+    title: "Luminarie di Natale a Sorrento: M'illumino d'Inverno 2026",
+    slug: 'luminarie-natalizie-sorrento-millumino-inverno',
+    excerpt: "Il programma ufficiale della diciottesima edizione di M'illumino d'Inverno, dal 1° dicembre al 17 gennaio: luci del centro, concerti, presepi e Capodanno in Piazza Tasso.",
     category: 'GUIDE',
-    date: '21 Ottobre 2026',
-    readTime: '10 min',
-    image: '/images/luci-artista-salerno-hero.webp',
-    path: '/it-it/blog/luminarie-natalizie-sorrento-salerno/',
+    date: '8 Dicembre 2026',
+    readTime: '9 min',
+    image: '/images/sorrento-albero-natale-hero.webp',
+    path: '/it-it/blog/luminarie-natalizie-sorrento-millumino-inverno/',
   },
   {
     id: '36',

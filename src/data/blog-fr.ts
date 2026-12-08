@@ -12,6 +12,17 @@ export interface BlogPostFr {
 
 export const blogPostsFr: BlogPostFr[] = [
   {
+    id: '48',
+    title: "Luci d'Artista à Salerne : illuminations de Noël 2026/2027",
+    slug: 'illuminations-noel-salerne-luci-artista',
+    excerpt: "La vingt et unième édition du 7 novembre 2026 au 24 janvier 2027 : 31 installations et 4 vidéomappings gratuits, le parcours, le métro du soir et comment venir depuis Sorrente et la côte.",
+    category: 'GUIDE',
+    date: '8 décembre 2026',
+    readTime: '8 min',
+    image: '/images/luci-artista-salerno-hero.webp',
+    path: '/fr-fr/blog/illuminations-noel-salerne-luci-artista/',
+  },
+  {
     id: '47',
     title: "Tombola napolitaine et smorfia : ce que veulent dire les numéros",
     slug: 'tombola-napolitaine-smorfia',
@@ -123,14 +134,14 @@ export const blogPostsFr: BlogPostFr[] = [
   },
   {
     id: '37',
-    title: 'Illuminations de Noël à Sorrente et Salerne',
-    slug: 'illuminations-noel-sorrente-salerne',
-    excerpt: "Luci d'Artista et M'illumino d'Inverno : dates attendues pour la saison 2026/2027, emplacement des installations, transports en soirée et comment combiner les deux villes en un voyage.",
+    title: "Illuminations de Noël à Sorrente : M'illumino d'Inverno 2026",
+    slug: 'illuminations-noel-sorrente-millumino-inverno',
+    excerpt: "Le programme officiel de la dix-huitième édition de M'illumino d'Inverno, du 1er décembre au 17 janvier : lumières du centre, concerts, crèches et Nouvel An sur la Piazza Tasso.",
     category: 'GUIDE',
-    date: '21 octobre 2026',
-    readTime: '10 min',
-    image: '/images/luci-artista-salerno-hero.webp',
-    path: '/fr-fr/blog/illuminations-noel-sorrente-salerne/',
+    date: '8 décembre 2026',
+    readTime: '9 min',
+    image: '/images/sorrento-albero-natale-hero.webp',
+    path: '/fr-fr/blog/illuminations-noel-sorrente-millumino-inverno/',
   },
   {
     id: '36',
