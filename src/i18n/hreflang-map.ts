@@ -515,6 +515,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/blog/maiori-vs-minori/',
     source: 'slugMap',
   },
+  '/de-de/blog/neapolitanische-tombola-smorfia/': {
+    url: 'https://amalficoast-travel.com/de-de/blog/neapolitanische-tombola-smorfia/',
+    canonical: 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+      'de-de': 'https://amalficoast-travel.com/de-de/blog/neapolitanische-tombola-smorfia/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/blog/tombola-napolitaine-smorfia/',
+      'es-es': 'https://amalficoast-travel.com/es-es/blog/tombola-napolitana-smorfia/',
+      'it-it': 'https://amalficoast-travel.com/it-it/blog/tombola-napoletana-smorfia/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+    source: 'slugMap',
+  },
   '/de-de/blog/paris-amalfikueste-zug/': {
     url: 'https://amalficoast-travel.com/de-de/blog/paris-amalfikueste-zug/',
     canonical: 'https://amalficoast-travel.com/en-us/blog/paris-to-amalfi-coast-train/',
@@ -1828,6 +1841,32 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/capodanno-sorrento/',
     source: 'slugMap',
   },
+  '/de-de/veranstaltungen/sorrentinische-halbinsel/epifania-penisola-sorrentina/': {
+    url: 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/epifania-penisola-sorrentina/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/epifania-penisola-sorrentina/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/epifania-penisola-sorrentina/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/epifania-penisola-sorrentina/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/epifania-penisola-sorrentina/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+    source: 'slugMap',
+  },
+  '/de-de/veranstaltungen/sorrentinische-halbinsel/falo-santa-lucia-sorrento/': {
+    url: 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/falo-santa-lucia-sorrento/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/falo-santa-lucia-sorrento/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/falo-santa-lucia-sorrento/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/falo-santa-lucia-sorrento/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/falo-santa-lucia-sorrento/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+    source: 'slugMap',
+  },
   '/de-de/veranstaltungen/sorrentinische-halbinsel/festa-sant-antonino/': {
     url: 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/festa-sant-antonino/',
     canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/festa-sant-antonino/',
@@ -1867,6 +1906,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/madonna-della-libera/',
     source: 'slugMap',
   },
+  '/de-de/veranstaltungen/sorrentinische-halbinsel/mercatini-natale-sorrento/': {
+    url: 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/mercatini-natale-sorrento/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/mercatini-natale-sorrento/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/mercatini-natale-sorrento/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/mercatini-natale-sorrento/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/mercatini-natale-sorrento/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+    source: 'slugMap',
+  },
   '/de-de/veranstaltungen/sorrentinische-halbinsel/millumino-inverno-sorrento/': {
     url: 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/millumino-inverno-sorrento/',
     canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/',
@@ -1878,6 +1930,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
       'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/millumino-inverno-sorrento/',
     },
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/',
+    source: 'slugMap',
+  },
+  '/de-de/veranstaltungen/sorrentinische-halbinsel/presepi-penisola-sorrentina/': {
+    url: 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/presepi-penisola-sorrentina/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/presepi-penisola-sorrentina/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/presepi-penisola-sorrentina/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/presepi-penisola-sorrentina/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/presepi-penisola-sorrentina/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
     source: 'slugMap',
   },
   '/de-de/veranstaltungen/sorrentinische-halbinsel/processioni-venerdi-santo-sorrento/': {
@@ -2659,6 +2724,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/blog/neapolitan-christmas-sweets/',
     source: 'slugMap',
   },
+  '/en-us/blog/neapolitan-tombola-smorfia/': {
+    url: 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+    canonical: 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+      'de-de': 'https://amalficoast-travel.com/de-de/blog/neapolitanische-tombola-smorfia/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/blog/tombola-napolitaine-smorfia/',
+      'es-es': 'https://amalficoast-travel.com/es-es/blog/tombola-napolitana-smorfia/',
+      'it-it': 'https://amalficoast-travel.com/it-it/blog/tombola-napoletana-smorfia/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+    source: 'slugMap',
+  },
   '/en-us/blog/paris-to-amalfi-coast-train/': {
     url: 'https://amalficoast-travel.com/en-us/blog/paris-to-amalfi-coast-train/',
     canonical: 'https://amalficoast-travel.com/en-us/blog/paris-to-amalfi-coast-train/',
@@ -3241,6 +3319,32 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/capodanno-sorrento/',
     source: 'slugMap',
   },
+  '/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/': {
+    url: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/epifania-penisola-sorrentina/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/epifania-penisola-sorrentina/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/epifania-penisola-sorrentina/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/epifania-penisola-sorrentina/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+    source: 'slugMap',
+  },
+  '/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/': {
+    url: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/falo-santa-lucia-sorrento/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/falo-santa-lucia-sorrento/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/falo-santa-lucia-sorrento/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/falo-santa-lucia-sorrento/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+    source: 'slugMap',
+  },
   '/en-us/events/sorrento-peninsula/festa-sant-antonino/': {
     url: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/festa-sant-antonino/',
     canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/festa-sant-antonino/',
@@ -3280,6 +3384,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/madonna-della-libera/',
     source: 'slugMap',
   },
+  '/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/': {
+    url: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/mercatini-natale-sorrento/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/mercatini-natale-sorrento/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/mercatini-natale-sorrento/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/mercatini-natale-sorrento/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+    source: 'slugMap',
+  },
   '/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/': {
     url: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/',
     canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/',
@@ -3291,6 +3408,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
       'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/millumino-inverno-sorrento/',
     },
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/',
+    source: 'slugMap',
+  },
+  '/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/': {
+    url: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/presepi-penisola-sorrentina/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/presepi-penisola-sorrentina/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/presepi-penisola-sorrentina/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/presepi-penisola-sorrentina/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
     source: 'slugMap',
   },
   '/en-us/events/sorrento-peninsula/processioni-venerdi-santo-sorrento/': {
@@ -4424,6 +4554,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/blog/thermal-spas-ischia-sorrento/',
     source: 'slugMap',
   },
+  '/es-es/blog/tombola-napolitana-smorfia/': {
+    url: 'https://amalficoast-travel.com/es-es/blog/tombola-napolitana-smorfia/',
+    canonical: 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+      'de-de': 'https://amalficoast-travel.com/de-de/blog/neapolitanische-tombola-smorfia/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/blog/tombola-napolitaine-smorfia/',
+      'es-es': 'https://amalficoast-travel.com/es-es/blog/tombola-napolitana-smorfia/',
+      'it-it': 'https://amalficoast-travel.com/it-it/blog/tombola-napoletana-smorfia/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+    source: 'slugMap',
+  },
   '/es-es/blog/torre-dello-ziro/': {
     url: 'https://amalficoast-travel.com/es-es/blog/torre-dello-ziro/',
     canonical: 'https://amalficoast-travel.com/en-us/blog/torre-dello-ziro/',
@@ -4943,6 +5086,32 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/capodanno-sorrento/',
     source: 'slugMap',
   },
+  '/es-es/eventos/peninsula-sorrentina/epifania-penisola-sorrentina/': {
+    url: 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/epifania-penisola-sorrentina/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/epifania-penisola-sorrentina/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/epifania-penisola-sorrentina/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/epifania-penisola-sorrentina/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/epifania-penisola-sorrentina/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+    source: 'slugMap',
+  },
+  '/es-es/eventos/peninsula-sorrentina/falo-santa-lucia-sorrento/': {
+    url: 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/falo-santa-lucia-sorrento/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/falo-santa-lucia-sorrento/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/falo-santa-lucia-sorrento/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/falo-santa-lucia-sorrento/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/falo-santa-lucia-sorrento/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+    source: 'slugMap',
+  },
   '/es-es/eventos/peninsula-sorrentina/festa-sant-antonino/': {
     url: 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/festa-sant-antonino/',
     canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/festa-sant-antonino/',
@@ -4982,6 +5151,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/madonna-della-libera/',
     source: 'slugMap',
   },
+  '/es-es/eventos/peninsula-sorrentina/mercatini-natale-sorrento/': {
+    url: 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/mercatini-natale-sorrento/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/mercatini-natale-sorrento/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/mercatini-natale-sorrento/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/mercatini-natale-sorrento/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/mercatini-natale-sorrento/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+    source: 'slugMap',
+  },
   '/es-es/eventos/peninsula-sorrentina/millumino-inverno-sorrento/': {
     url: 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/millumino-inverno-sorrento/',
     canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/',
@@ -4993,6 +5175,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
       'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/millumino-inverno-sorrento/',
     },
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/',
+    source: 'slugMap',
+  },
+  '/es-es/eventos/peninsula-sorrentina/presepi-penisola-sorrentina/': {
+    url: 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/presepi-penisola-sorrentina/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/presepi-penisola-sorrentina/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/presepi-penisola-sorrentina/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/presepi-penisola-sorrentina/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/presepi-penisola-sorrentina/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
     source: 'slugMap',
   },
   '/es-es/eventos/peninsula-sorrentina/processioni-venerdi-santo-sorrento/': {
@@ -6321,6 +6516,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/blog/thermal-spas-ischia-sorrento/',
     source: 'slugMap',
   },
+  '/fr-fr/blog/tombola-napolitaine-smorfia/': {
+    url: 'https://amalficoast-travel.com/fr-fr/blog/tombola-napolitaine-smorfia/',
+    canonical: 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+      'de-de': 'https://amalficoast-travel.com/de-de/blog/neapolitanische-tombola-smorfia/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/blog/tombola-napolitaine-smorfia/',
+      'es-es': 'https://amalficoast-travel.com/es-es/blog/tombola-napolitana-smorfia/',
+      'it-it': 'https://amalficoast-travel.com/it-it/blog/tombola-napoletana-smorfia/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+    source: 'slugMap',
+  },
   '/fr-fr/blog/torre-dello-ziro/': {
     url: 'https://amalficoast-travel.com/fr-fr/blog/torre-dello-ziro/',
     canonical: 'https://amalficoast-travel.com/en-us/blog/torre-dello-ziro/',
@@ -6851,6 +7059,32 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/capodanno-sorrento/',
     source: 'slugMap',
   },
+  '/fr-fr/evenements/peninsule-sorrentine/epifania-penisola-sorrentina/': {
+    url: 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/epifania-penisola-sorrentina/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/epifania-penisola-sorrentina/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/epifania-penisola-sorrentina/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/epifania-penisola-sorrentina/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/epifania-penisola-sorrentina/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+    source: 'slugMap',
+  },
+  '/fr-fr/evenements/peninsule-sorrentine/falo-santa-lucia-sorrento/': {
+    url: 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/falo-santa-lucia-sorrento/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/falo-santa-lucia-sorrento/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/falo-santa-lucia-sorrento/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/falo-santa-lucia-sorrento/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/falo-santa-lucia-sorrento/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+    source: 'slugMap',
+  },
   '/fr-fr/evenements/peninsule-sorrentine/festa-sant-antonino/': {
     url: 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/festa-sant-antonino/',
     canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/festa-sant-antonino/',
@@ -6890,6 +7124,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/madonna-della-libera/',
     source: 'slugMap',
   },
+  '/fr-fr/evenements/peninsule-sorrentine/mercatini-natale-sorrento/': {
+    url: 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/mercatini-natale-sorrento/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/mercatini-natale-sorrento/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/mercatini-natale-sorrento/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/mercatini-natale-sorrento/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/mercatini-natale-sorrento/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+    source: 'slugMap',
+  },
   '/fr-fr/evenements/peninsule-sorrentine/millumino-inverno-sorrento/': {
     url: 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/millumino-inverno-sorrento/',
     canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/',
@@ -6901,6 +7148,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
       'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/millumino-inverno-sorrento/',
     },
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/',
+    source: 'slugMap',
+  },
+  '/fr-fr/evenements/peninsule-sorrentine/presepi-penisola-sorrentina/': {
+    url: 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/presepi-penisola-sorrentina/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/presepi-penisola-sorrentina/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/presepi-penisola-sorrentina/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/presepi-penisola-sorrentina/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/presepi-penisola-sorrentina/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
     source: 'slugMap',
   },
   '/fr-fr/evenements/peninsule-sorrentine/processioni-venerdi-santo-sorrento/': {
@@ -8229,6 +8489,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/blog/thermal-spas-ischia-sorrento/',
     source: 'slugMap',
   },
+  '/it-it/blog/tombola-napoletana-smorfia/': {
+    url: 'https://amalficoast-travel.com/it-it/blog/tombola-napoletana-smorfia/',
+    canonical: 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+      'de-de': 'https://amalficoast-travel.com/de-de/blog/neapolitanische-tombola-smorfia/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/blog/tombola-napolitaine-smorfia/',
+      'es-es': 'https://amalficoast-travel.com/es-es/blog/tombola-napolitana-smorfia/',
+      'it-it': 'https://amalficoast-travel.com/it-it/blog/tombola-napoletana-smorfia/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/blog/neapolitan-tombola-smorfia/',
+    source: 'slugMap',
+  },
   '/it-it/blog/torre-dello-ziro/': {
     url: 'https://amalficoast-travel.com/it-it/blog/torre-dello-ziro/',
     canonical: 'https://amalficoast-travel.com/en-us/blog/torre-dello-ziro/',
@@ -8865,6 +9138,32 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/capodanno-sorrento/',
     source: 'slugMap',
   },
+  '/it-it/eventi/penisola-sorrentina/epifania-penisola-sorrentina/': {
+    url: 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/epifania-penisola-sorrentina/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/epifania-penisola-sorrentina/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/epifania-penisola-sorrentina/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/epifania-penisola-sorrentina/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/epifania-penisola-sorrentina/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/epifania-penisola-sorrentina/',
+    source: 'slugMap',
+  },
+  '/it-it/eventi/penisola-sorrentina/falo-santa-lucia-sorrento/': {
+    url: 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/falo-santa-lucia-sorrento/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/falo-santa-lucia-sorrento/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/falo-santa-lucia-sorrento/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/falo-santa-lucia-sorrento/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/falo-santa-lucia-sorrento/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/falo-santa-lucia-sorrento/',
+    source: 'slugMap',
+  },
   '/it-it/eventi/penisola-sorrentina/festa-sant-antonino/': {
     url: 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/festa-sant-antonino/',
     canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/festa-sant-antonino/',
@@ -8904,6 +9203,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/madonna-della-libera/',
     source: 'slugMap',
   },
+  '/it-it/eventi/penisola-sorrentina/mercatini-natale-sorrento/': {
+    url: 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/mercatini-natale-sorrento/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/mercatini-natale-sorrento/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/mercatini-natale-sorrento/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/mercatini-natale-sorrento/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/mercatini-natale-sorrento/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/mercatini-natale-sorrento/',
+    source: 'slugMap',
+  },
   '/it-it/eventi/penisola-sorrentina/millumino-inverno-sorrento/': {
     url: 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/millumino-inverno-sorrento/',
     canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/',
@@ -8915,6 +9227,19 @@ export const hrefLangMap: Record<string, HrefLangEntry> = {
       'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/millumino-inverno-sorrento/',
     },
     'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/millumino-inverno-sorrento/',
+    source: 'slugMap',
+  },
+  '/it-it/eventi/penisola-sorrentina/presepi-penisola-sorrentina/': {
+    url: 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/presepi-penisola-sorrentina/',
+    canonical: 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
+    alternates: {
+      'en-us': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
+      'de-de': 'https://amalficoast-travel.com/de-de/veranstaltungen/sorrentinische-halbinsel/presepi-penisola-sorrentina/',
+      'fr-fr': 'https://amalficoast-travel.com/fr-fr/evenements/peninsule-sorrentine/presepi-penisola-sorrentina/',
+      'es-es': 'https://amalficoast-travel.com/es-es/eventos/peninsula-sorrentina/presepi-penisola-sorrentina/',
+      'it-it': 'https://amalficoast-travel.com/it-it/eventi/penisola-sorrentina/presepi-penisola-sorrentina/',
+    },
+    'x-default': 'https://amalficoast-travel.com/en-us/events/sorrento-peninsula/presepi-penisola-sorrentina/',
     source: 'slugMap',
   },
   '/it-it/eventi/penisola-sorrentina/processioni-venerdi-santo-sorrento/': {
@@ -9609,7 +9934,7 @@ export function getXDefault(url: string): string | null {
  * Map statistics
  */
 export const hrefLangStats = {
-  totalUrls: 736,
+  totalUrls: 761,
   locales: ["en-us","de-de","fr-fr","es-es","it-it"],
-  generatedAt: '2026-10-16T17:43:21.259Z',
+  generatedAt: '2026-12-08T08:37:37.447Z',
 };
